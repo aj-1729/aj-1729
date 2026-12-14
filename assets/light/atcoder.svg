@@ -11,7 +11,7 @@
 <text x="33" y="43" fill="#8B5E25" font-size="14" font-weight="700" text-anchor="start" opacity="1">ATCODER / barebone</text>
 <text x="647" y="43" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="end" opacity="1">BENCHMARK</text>
 <path d="M33 58L647 58" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
-<text x="34" y="88" fill="#29231B" font-size="19" font-weight="700" text-anchor="start" opacity="1">Rating —</text>
-<text x="646" y="88" fill="#29231B" font-size="17" font-weight="400" text-anchor="end" opacity="1">Rated contests —</text>
-<text x="34" y="115" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="start" opacity="1">PENDING FIRST SYNC</text>
+<text x="34" y="88" fill="#29231B" font-size="19" font-weight="700" text-anchor="start" opacity="1">Rating 833</text>
+<text x="646" y="88" fill="#29231B" font-size="17" font-weight="400" text-anchor="end" opacity="1">Rated contests 10</text>
+<text x="34" y="115" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="start" opacity="1">SYNC / 2026-12-14 13:47 UTC</text>
 </g></svg>

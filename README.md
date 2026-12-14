@@ -11,7 +11,36 @@ I'm Ashwini, an AI & ML student at BIT Mesra. I enjoy reading unfamiliar codebas
 ## `01` / Upstream event stream
 
 <!-- ACTIVITY:START -->
-_Public activity unavailable; waiting for the first successful GitHub sync._
+**`PR OPEN`** · `2026-12-14` · [langfuse/langfuse #22028](https://github.com/langfuse/langfuse/pull/22028)
+
+fix(datasets): preserve pagination when navigating back
+
+---
+
+**`ISSUE CREATED`** · `2026-12-14` · [langfuse/langfuse #22026](https://github.com/langfuse/langfuse/issues/22026)
+
+bug: Datasets table resets to the first page when navigating back from a dataset
+
+---
+
+**`PR OPEN`** · `2026-12-13` · [openscad/openscad #7415](https://github.com/openscad/openscad/pull/7415)
+
+Replace stylesheet-based Color List field sizing with native Qt font metrics
+
+---
+
+**`ISSUE CREATED`** · `2026-12-13` · [openscad/openscad #7414](https://github.com/openscad/openscad/issues/7414)
+
+Replace stylesheet-based field sizing in ColorList.ui with native Qt sizing
+
+---
+
+**`PR OPEN`** · `2026-12-13` · [langfuse/langfuse #22021](https://github.com/langfuse/langfuse/pull/22021)
+
+fix(datasets): show a retry option when the dataset check fails
+
+
+<sub>Last successful GitHub sync: 2026-12-14 13:47 UTC. PRs dated by creation or merge; issues by creation.</sub>
 <!-- ACTIVITY:END -->
 
 ## `02` / Upstream network
@@ -27,9 +56,9 @@ _Public activity unavailable; waiting for the first successful GitHub sync._
 <!-- NETWORK:START -->
 | Ecosystem | Area of interest | Activity |
 | :-- | :-- | :-- |
-| [Langfuse](https://github.com/langfuse/langfuse) | LLM engineering & observability | Awaiting sync |
-| [OpenSCAD](https://github.com/openscad/openscad) | C++ & computational geometry | Awaiting sync |
-| [omegaUp](https://github.com/omegaup/omegaup) | Programming education & platforms | Awaiting sync |
+| [Langfuse](https://github.com/langfuse/langfuse) | LLM engineering & observability | 0 merged · 2 issues · 2 PRs |
+| [OpenSCAD](https://github.com/openscad/openscad) | C++ & computational geometry | 1 merged · 1 issues · 2 PRs |
+| [omegaUp](https://github.com/omegaup/omegaup) | Programming education & platforms | 2 merged · 2 issues · 5 PRs |
 <!-- NETWORK:END -->
 
 <sub>Public upstream PRs and issues only; self-owned repositories excluded. Contributions do not imply organization membership or employment.</sub>
@@ -59,7 +88,7 @@ Primary competitive programming language: **C++**.
 [LeetCode / aj-1729](https://leetcode.com/u/aj-1729/) · [Codeforces / radix](https://codeforces.com/profile/radix) · [AtCoder / barebone](https://atcoder.jp/users/barebone)
 
 <!-- BENCHMARKS:START -->
-<sub>LeetCode: pending first sync • Codeforces: pending first sync • AtCoder: pending first sync</sub>
+<sub>LeetCode: 2026-12-14 13:47 UTC • Codeforces: 2026-12-14 13:47 UTC • AtCoder: 2026-12-14 13:47 UTC</sub>
 <!-- BENCHMARKS:END -->
 
 ## `04` / Engineering interests
