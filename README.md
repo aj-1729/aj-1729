@@ -42,4 +42,4 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 ### On campus
 
-**General Secretary** · IET On Campus, BIT Mesra &nbsp; / &nbsp; **Technical Head** · IEEE
+**General Secretary** · IET  &nbsp; / &nbsp; **Technical Head** · IEEE
