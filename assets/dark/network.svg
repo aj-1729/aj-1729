@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="335" viewBox="0 0 680 335" role="img" aria-labelledby="title desc">
+<title id="title">Upstream network</title><desc id="desc">Public merged PRs, created issues, and submitted PRs; selected open-source ecosystems.</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#D6AE72" opacity=".07"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#F2E7D5" opacity=".035"/></pattern>
+<filter id="glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="680" height="335" rx="10" fill="#141414"/><rect width="680" height="335" rx="10" fill="url(#grid)"/><rect width="680" height="335" rx="10" fill="url(#scan)"/>
+<path d="M18 49V18H81 M599 18H662V49 M18 286V317H81 M599 317H662V286" stroke="#D6AE72" stroke-opacity=".55" fill="none"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="33" y="43" fill="#D6AE72" font-size="14" font-weight="700" text-anchor="start" opacity="1">UPSTREAM NETWORK</text>
+<text x="647" y="43" fill="#D6AE72" font-size="12" font-weight="400" text-anchor="end" opacity="1">PUBLIC DATA</text>
+<path d="M33 58L647 58" stroke="#D6AE72" stroke-opacity="0.35" fill="none"/>
+<rect x="34" y="75" width="194" height="83" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="47" y="99" fill="#D6AE72" font-size="13" font-weight="400" text-anchor="start" opacity="1">MERGED PRs</text>
+<text x="47" y="139" fill="#F2E7D5" font-size="32" font-weight="700" text-anchor="start" opacity="1">—</text>
+<rect x="243" y="75" width="194" height="83" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="256" y="99" fill="#D6AE72" font-size="13" font-weight="400" text-anchor="start" opacity="1">ISSUES CREATED</text>
+<text x="256" y="139" fill="#F2E7D5" font-size="32" font-weight="700" text-anchor="start" opacity="1">—</text>
+<rect x="452" y="75" width="194" height="83" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="465" y="99" fill="#D6AE72" font-size="13" font-weight="400" text-anchor="start" opacity="1">TOTAL PRs</text>
+<text x="465" y="139" fill="#F2E7D5" font-size="32" font-weight="700" text-anchor="start" opacity="1">—</text>
+<path d="M340 210V229H133V249 M340 229V249 M340 229H547V249" fill="none" stroke="#D6AE72" opacity=".6"/>
+<rect x="240" y="177" width="200" height="36" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="340" y="201" fill="#F2E7D5" font-size="18" font-weight="700" text-anchor="middle" opacity="1">aj-1729</text>
+<rect x="34" y="249" width="194" height="48" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="131" y="279" fill="#F2E7D5" font-size="20" font-weight="700" text-anchor="middle" opacity="1">Langfuse</text>
+<circle cx="131" cy="249" r="3" fill="#D6AE72"/>
+<rect x="243" y="249" width="194" height="48" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="340" y="279" fill="#F2E7D5" font-size="20" font-weight="700" text-anchor="middle" opacity="1">OpenSCAD</text>
+<circle cx="340" cy="249" r="3" fill="#D6AE72"/>
+<rect x="452" y="249" width="194" height="48" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="549" y="279" fill="#F2E7D5" font-size="20" font-weight="700" text-anchor="middle" opacity="1">omegaUp</text>
+<circle cx="549" cy="249" r="3" fill="#D6AE72"/>
+<text x="34" y="318" fill="#D6AE72" font-size="12" font-weight="400" text-anchor="start" opacity="1">PENDING FIRST SYNC</text>
+</g></svg>

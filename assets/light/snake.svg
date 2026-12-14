@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="105" viewBox="0 0 680 105" role="img" aria-labelledby="title desc">
+<title id="title">Contribution daemon pending</title><desc id="desc">The contribution animation will appear after the first successful GitHub Actions run.</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8B5E25" opacity=".07"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#29231B" opacity=".035"/></pattern>
+<filter id="glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="680" height="105" rx="10" fill="#FBF7ED"/><rect width="680" height="105" rx="10" fill="url(#grid)"/><rect width="680" height="105" rx="10" fill="url(#scan)"/>
+<path d="M18 49V18H81 M599 18H662V49 M18 56V87H81 M599 87H662V56" stroke="#8B5E25" stroke-opacity=".55" fill="none"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="33" y="43" fill="#8B5E25" font-size="14" font-weight="700" text-anchor="start" opacity="1">CONTRIBUTION DAEMON</text>
+<text x="647" y="43" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="end" opacity="1">WAITING</text>
+<path d="M33 58L647 58" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
+<text x="34" y="85" fill="#8B5E25" font-size="17" font-weight="400" text-anchor="start" opacity="1">$ ./consume-logs  -- awaiting first sync</text>
+</g></svg>

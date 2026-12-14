@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="133" viewBox="0 0 680 133" role="img" aria-labelledby="title desc">
+<title id="title">AtCoder benchmarks</title><desc id="desc">Current algorithm contest rating and rated contests.</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8B5E25" opacity=".07"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#29231B" opacity=".035"/></pattern>
+<filter id="glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="680" height="133" rx="10" fill="#FBF7ED"/><rect width="680" height="133" rx="10" fill="url(#grid)"/><rect width="680" height="133" rx="10" fill="url(#scan)"/>
+<path d="M18 49V18H81 M599 18H662V49 M18 84V115H81 M599 115H662V84" stroke="#8B5E25" stroke-opacity=".55" fill="none"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="33" y="43" fill="#8B5E25" font-size="14" font-weight="700" text-anchor="start" opacity="1">ATCODER / barebone</text>
+<text x="647" y="43" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="end" opacity="1">BENCHMARK</text>
+<path d="M33 58L647 58" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
+<text x="34" y="88" fill="#29231B" font-size="19" font-weight="700" text-anchor="start" opacity="1">Rating —</text>
+<text x="646" y="88" fill="#29231B" font-size="17" font-weight="400" text-anchor="end" opacity="1">Rated contests —</text>
+<text x="34" y="115" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="start" opacity="1">PENDING FIRST SYNC</text>
+</g></svg>

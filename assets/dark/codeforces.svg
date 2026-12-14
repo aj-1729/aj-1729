@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="364" viewBox="0 0 680 364" role="img" aria-labelledby="title desc">
+<title id="title">Codeforces benchmarks</title><desc id="desc">Unique accepted problems, rating and contest history. Dashes mean data unavailable.</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#D6AE72" opacity=".07"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#F2E7D5" opacity=".035"/></pattern>
+<filter id="glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="680" height="364" rx="10" fill="#141414"/><rect width="680" height="364" rx="10" fill="url(#grid)"/><rect width="680" height="364" rx="10" fill="url(#scan)"/>
+<path d="M18 49V18H81 M599 18H662V49 M18 315V346H81 M599 346H662V315" stroke="#D6AE72" stroke-opacity=".55" fill="none"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="33" y="43" fill="#D6AE72" font-size="14" font-weight="700" text-anchor="start" opacity="1">CODEFORCES / radix</text>
+<text x="647" y="43" fill="#D6AE72" font-size="12" font-weight="400" text-anchor="end" opacity="1">BENCHMARK</text>
+<path d="M33 58L647 58" stroke="#D6AE72" stroke-opacity="0.35" fill="none"/>
+<text x="34" y="120" fill="#F2E7D5" font-size="47" font-weight="700" text-anchor="start" opacity="1">—</text>
+<text x="34" y="145" fill="#D6AE72" font-size="14" font-weight="400" text-anchor="start" opacity="1">UNIQUE PROBLEMS SOLVED</text>
+<rect x="34" y="163" width="194" height="63" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="44" y="184" fill="#D6AE72" font-size="12" font-weight="400" text-anchor="start" opacity="1">RATING</text>
+<text x="44" y="211" fill="#F2E7D5" font-size="23" font-weight="700" text-anchor="start" opacity="1">—</text>
+<rect x="243" y="163" width="194" height="63" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="253" y="184" fill="#D6AE72" font-size="12" font-weight="400" text-anchor="start" opacity="1">PEAK</text>
+<text x="253" y="211" fill="#F2E7D5" font-size="23" font-weight="700" text-anchor="start" opacity="1">—</text>
+<rect x="452" y="163" width="194" height="63" rx="4" fill="#D6AE72" fill-opacity="0.055" stroke="#D6AE72" stroke-opacity=".4"/>
+<text x="462" y="184" fill="#D6AE72" font-size="12" font-weight="400" text-anchor="start" opacity="1">RATED CONTESTS</text>
+<text x="462" y="211" fill="#F2E7D5" font-size="23" font-weight="700" text-anchor="start" opacity="1">—</text>
+<text x="34" y="249" fill="#F2E7D5" font-size="13" font-weight="400" text-anchor="start" opacity="1">AC by rating: 800–1199 —  /  1200–1599 —  /  1600+ —  /  Unrated —</text>
+<path d="M34 326L646 326" stroke="#D6AE72" stroke-opacity="0.2" fill="none"/>
+<text x="42" y="316" fill="#D6AE72" font-size="13" font-weight="400" text-anchor="start" opacity="1">No rating history available</text>
+<text x="34" y="347" fill="#D6AE72" font-size="12" font-weight="400" text-anchor="start" opacity="1">PENDING FIRST SYNC</text>
+</g></svg>

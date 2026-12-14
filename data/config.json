@@ -1,0 +1,11 @@
+{
+  "github": "aj-1729",
+  "leetcode": "aj-1729",
+  "codeforces": "radix",
+  "atcoder": "barebone",
+  "organizations": [
+    {"owner": "langfuse", "name": "Langfuse", "domain": "LLM engineering & observability", "url": "https://github.com/langfuse/langfuse"},
+    {"owner": "openscad", "name": "OpenSCAD", "domain": "C++ & computational geometry", "url": "https://github.com/openscad/openscad"},
+    {"owner": "omegaup", "name": "omegaUp", "domain": "Programming education & platforms", "url": "https://github.com/omegaup/omegaup"}
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="343" viewBox="0 0 680 343" role="img" aria-labelledby="title desc">
+<title id="title">Engineering interests</title><desc id="desc">Areas of learning and development, not proficiency ratings.</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8B5E25" opacity=".07"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#29231B" opacity=".035"/></pattern>
+<filter id="glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="680" height="343" rx="10" fill="#FBF7ED"/><rect width="680" height="343" rx="10" fill="url(#grid)"/><rect width="680" height="343" rx="10" fill="url(#scan)"/>
+<path d="M18 49V18H81 M599 18H662V49 M18 294V325H81 M599 325H662V294" stroke="#8B5E25" stroke-opacity=".55" fill="none"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="33" y="43" fill="#8B5E25" font-size="14" font-weight="700" text-anchor="start" opacity="1">ENGINEERING INTERESTS</text>
+<text x="647" y="43" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="end" opacity="1">RUNTIME MANIFEST</text>
+<path d="M33 58L647 58" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
+<path d="M41 84L41 308" stroke="#8B5E25" stroke-opacity="0.7" fill="none"/>
+<circle cx="41" cy="91" r="4" fill="#8B5E25"/>
+<path d="M45 91L65 91" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
+<text x="72" y="96" fill="#29231B" font-size="19" font-weight="700" text-anchor="start" opacity="1">Backend &amp; full-stack</text>
+<text x="72" y="117" fill="#8B5E25" font-size="14" font-weight="400" text-anchor="start" opacity="1">Node.js / Express / PostgreSQL / Redis</text>
+<circle cx="41" cy="144" r="4" fill="#8B5E25"/>
+<path d="M45 144L65 144" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
+<text x="72" y="149" fill="#29231B" font-size="19" font-weight="700" text-anchor="start" opacity="1">AI engineering</text>
+<text x="72" y="170" fill="#8B5E25" font-size="14" font-weight="400" text-anchor="start" opacity="1">LLM systems / observability / machine learning</text>
+<circle cx="41" cy="197" r="4" fill="#8B5E25"/>
+<path d="M45 197L65 197" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
+<text x="72" y="202" fill="#29231B" font-size="19" font-weight="700" text-anchor="start" opacity="1">Cloud &amp; infrastructure</text>
+<text x="72" y="223" fill="#8B5E25" font-size="14" font-weight="400" text-anchor="start" opacity="1">Linux / Docker / Kubernetes</text>
+<circle cx="41" cy="250" r="4" fill="#8B5E25"/>
+<path d="M45 250L65 250" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
+<text x="72" y="255" fill="#29231B" font-size="19" font-weight="700" text-anchor="start" opacity="1">Algorithms</text>
+<text x="72" y="276" fill="#8B5E25" font-size="14" font-weight="400" text-anchor="start" opacity="1">C++ / STL / DSA / competitive programming</text>
+<circle cx="41" cy="303" r="4" fill="#8B5E25"/>
+<path d="M45 303L65 303" stroke="#8B5E25" stroke-opacity="0.35" fill="none"/>
+<text x="72" y="308" fill="#29231B" font-size="19" font-weight="700" text-anchor="start" opacity="1">Open source</text>
+<text x="72" y="329" fill="#8B5E25" font-size="14" font-weight="400" text-anchor="start" opacity="1">Codebase exploration / debugging / upstream fixes</text>
+</g></svg>
