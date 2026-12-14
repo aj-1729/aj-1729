@@ -28,7 +28,16 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 [LeetCode · aj-1729](https://leetcode.com/u/aj-1729/) · [Codeforces · radix](https://codeforces.com/profile/radix) · [AtCoder · barebone](https://atcoder.jp/users/barebone)
 
 <!-- STATS:START -->
+<details>
+<summary>Contest stats</summary>
 
+| Platform | Solved | Rating | Contests |
+| :-- | --: | --: | --: |
+| LeetCode | 714 | 1958 | 24 |
+| Codeforces | 545 | 1410 | 21 |
+| AtCoder | — | 833 | 10 |
+
+</details>
 <!-- STATS:END -->
 
 ### On campus
