@@ -28,13 +28,13 @@ python3 scripts/test_profile.py        # offline unit tests
 python3 scripts/update.py              # fetch public APIs and render
 ```
 
-The workflow runs every six hours (GitHub schedules may be delayed). Each successful source writes its own UTC timestamp. A failed source retains its last successful values and shows a stale notice. Before the first success, missing numbers are dashes, not zeroes. The snake has a placeholder until its first generation succeeds. LeetCode uses an undocumented website GraphQL endpoint; AtCoder uses its public history JSON endpoint; both may change or block automated requests. Codeforces uses its documented API. GitHub search is indexed and may lag; the script rejects incomplete/pagination-mismatched results and snapshots exceeding the search API's 1,000-result cap rather than publishing partial totals. This is a scheduled snapshot, not a realtime server. The hero boot is purely a visual metaphor.
+The workflow runs every six hours (GitHub schedules may be delayed). Each successful source writes its own UTC timestamp. A failed source retains its last successful values and shows a stale notice. Recent contributions show the three latest public pull requests outside your own repositories, ordered by merge or creation date. Contest stats appear separately when available. Missing values in the table appear as dashes. The snake has a placeholder until its first generation succeeds. LeetCode uses an undocumented website GraphQL endpoint; AtCoder uses its public history JSON endpoint; both may change or block automated requests. Codeforces uses its documented API. GitHub search is indexed and may lag; the script rejects incomplete/pagination-mismatched results and snapshots exceeding the search API's 1,000-result cap rather than publishing partial totals. This is a scheduled snapshot, not a realtime server. The generated SVGs remain available in assets/ separately from the profile.
 
 The workflow runs both telemetry and snake every six hours in a single job to avoid competing bot pushes. The workflow commits only generated assets, data and README updates. If the snake action fails, its prior files normally remain; check the workflow logs. The workflow uses versioned action tags; pin to reviewed commit SHAs if stricter supply-chain controls are desired.
 
 ## What is counted
 
-- GitHub: public PRs and issues authored by `aj-1729`, excluding repositories owned by `aj-1729`. Merged PRs are identified by `merged_at`. PRs are dated by creation or merge; issues by creation. Closed unmerged PRs are not counted as merges. Counts include external individual-owned repositories and are not proof of employment or membership. The network highlights only Langfuse, OpenSCAD and omegaUp. Edit `data/config.json` to change the curated list; edit the network SVG renderer too if changing the three displayed nodes.
+- GitHub: public PRs and issues authored by `aj-1729`, excluding repositories owned by `aj-1729`. Merged PRs are identified by `merged_at`. PRs are dated by creation or merge; issues by creation. Closed unmerged PRs are not counted as merges. Counts include external individual-owned repositories and are not proof of employment or membership.
 - Codeforces: unique accepted problems by contest ID and problem index (or problemset identity for non-contest problems); difficulty buckets cover accepted problems only. Contest count is rated contest history. Rating graphs use contest order, not calendar spacing.
 - LeetCode: accepted unique problem counts by difficulty and contest data from the site's public profile query. Graphs use attended contest ratings in contest order.
 - AtCoder: current rating and rated contest count from the public algorithm contest history. No total solved count is claimed for AtCoder.
@@ -48,6 +48,6 @@ Verification links:
 
 ## Customize
 
-`data/config.json` contains public handles and the organization list. The layout, colors and role names are in `scripts/render.py`. The README's ACTIVITY, NETWORK and BENCHMARKS markers are regenerated; preserve them. All custom assets are SVG; no browser JavaScript or page-level styles. Light/dark assets are selected by `<picture>`. The three-color palettes use transparency and tonal variations, including the snake's contribution intensity shades.
+`data/config.json` contains public handles. Edit the introduction, links and campus roles in README.md. Keep the ACTIVITY and STATS markers so the refresh script can update the recent pull requests and expandable stats. GitHub supplies the profile fonts and background in both themes.
 
 Third-party snake generator: https://github.com/Platane/snk

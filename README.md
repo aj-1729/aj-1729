@@ -1,103 +1,36 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg">
-    <img src="assets/dark/hero.svg" width="860" alt="RADIX 1729 — Ashwini Jha, AI and ML student at BIT Mesra; open source, backend engineering and algorithms. Animated profile initialization.">
-  </picture>
-</div>
+# Ashwini Jha
 
-I'm Ashwini, an AI & ML student at BIT Mesra. I enjoy reading unfamiliar codebases, understanding how systems work, and fixing the things that break along the way. My focus is backend engineering, full-stack development and algorithms.
+**AI & ML at BIT Mesra** · Backend engineering · Competitive programming
 
-## `01` / Upstream event stream
+I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy chasing down bugs in unfamiliar codebases.
+
+[LinkedIn](https://www.linkedin.com/in/rad4ash/) · [Email](mailto:ashwinijhabit@gmail.com)
+
+## Recent contributions
 
 <!-- ACTIVITY:START -->
-_Public activity unavailable; waiting for the first successful GitHub sync._
+
+**[Preserve pagination when navigating back](https://github.com/langfuse/langfuse/pull/22028)**<br>
+<sub>langfuse #22028 · Open · Dec 14, 2026</sub>
+
+**[Replace stylesheet-based Color List field sizing with native Qt font metrics](https://github.com/openscad/openscad/pull/7415)**<br>
+<sub>openscad #7415 · Open · Dec 13, 2026</sub>
+
+**[Show a retry option when the dataset check fails](https://github.com/langfuse/langfuse/pull/22021)**<br>
+<sub>langfuse #22021 · Open · Dec 13, 2026</sub>
+
 <!-- ACTIVITY:END -->
 
-## `02` / Upstream network
+[All pull requests ↗](https://github.com/search?q=author%3Aaj-1729+is%3Apr+is%3Apublic&type=pullrequests) · [Issues I've opened ↗](https://github.com/search?q=author%3Aaj-1729+is%3Aissue+is%3Apublic&type=issues)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/network.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/network.svg">
-    <img src="assets/dark/network.svg" width="860" alt="Open-source network and public upstream merged pull request and issue totals.">
-  </picture>
-</div>
+### Competitive programming
 
-<!-- NETWORK:START -->
-| Ecosystem | Area of interest | Activity |
-| :-- | :-- | :-- |
-| [Langfuse](https://github.com/langfuse/langfuse) | LLM engineering & observability | Awaiting sync |
-| [OpenSCAD](https://github.com/openscad/openscad) | C++ & computational geometry | Awaiting sync |
-| [omegaUp](https://github.com/omegaup/omegaup) | Programming education & platforms | Awaiting sync |
-<!-- NETWORK:END -->
+[LeetCode · aj-1729](https://leetcode.com/u/aj-1729/) · [Codeforces · radix](https://codeforces.com/profile/radix) · [AtCoder · barebone](https://atcoder.jp/users/barebone)
 
-<sub>Public upstream PRs and issues only; self-owned repositories excluded. Contributions do not imply organization membership or employment.</sub>
+<!-- STATS:START -->
 
-## `03` / Algorithmic benchmarks
+<!-- STATS:END -->
 
-Primary competitive programming language: **C++**.
+### On campus
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/leetcode.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/leetcode.svg">
-    <img src="assets/dark/leetcode.svg" width="860" alt="LeetCode solved counts by difficulty, contest rating and rating history.">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/codeforces.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/codeforces.svg">
-    <img src="assets/dark/codeforces.svg" width="860" alt="Codeforces unique accepted problems, current and maximum rating, rated contests and rating history.">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/atcoder.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/atcoder.svg">
-    <img src="assets/dark/atcoder.svg" width="860" alt="AtCoder current rating and rated contests.">
-  </picture>
-</div>
-
-[LeetCode / aj-1729](https://leetcode.com/u/aj-1729/) · [Codeforces / radix](https://codeforces.com/profile/radix) · [AtCoder / barebone](https://atcoder.jp/users/barebone)
-
-<!-- BENCHMARKS:START -->
-<sub>LeetCode: pending first sync • Codeforces: pending first sync • AtCoder: pending first sync</sub>
-<!-- BENCHMARKS:END -->
-
-## `04` / Engineering interests
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/interests.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/interests.svg">
-    <img src="assets/dark/interests.svg" width="860" alt="Engineering interests: backend and full-stack development, AI engineering, cloud infrastructure, algorithms and open-source development.">
-  </picture>
-</div>
-
-## `05` / Community roles
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/community.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/community.svg">
-    <img src="assets/dark/community.svg" width="860" alt="General Secretary — IET On Campus, BIT Mesra; Technical Head — IEEE.">
-  </picture>
-</div>
-
-## `06` / POST /connect
-
-| Endpoint | Address |
-| :-- | :-- |
-| `GET /github` | [aj-1729](https://github.com/aj-1729) |
-| `GET /linkedin` | [rad4ash](https://www.linkedin.com/in/rad4ash/) |
-| `POST /mail` | [ashwinijhabit@gmail.com](mailto:ashwinijhabit@gmail.com) |
-
-## `07` / Contribution daemon
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/snake.svg">
-    <img src="assets/dark/snake.svg" width="860" alt="Contribution daemon — animated snake consuming the GitHub contribution calendar once generated.">
-  </picture>
-</div>
-
-<div align="center"><sub>RADIX / 1729 — one commit at a time.</sub></div>
+**General Secretary** · IET On Campus, BIT Mesra &nbsp; / &nbsp; **Technical Head** · IEEE

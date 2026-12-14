@@ -50,30 +50,26 @@ def github():
     base = f'author:{user} is:public'
     issues = gh_search(base + ' is:issue')
     prs = gh_search(base + ' is:pr')
-    events, owners = [], {}
+    events = []
     totals = Counter()
     for kind, records in [('issue', issues), ('pr', prs)]:
         for item in records:
             owner, repo = item['repository_url'].rstrip('/').split('/')[-2:]
             if owner.lower() == user.lower():
                 continue
-            counts = owners.setdefault(owner.lower(), {'name': owner, 'prs': 0, 'merged': 0, 'issues': 0})
             if kind == 'pr':
-                counts['prs'] += 1
                 totals['prs'] += 1
                 merged = item.get('pull_request', {}).get('merged_at')
                 if merged:
-                    counts['merged'] += 1
                     totals['merged'] += 1
                     status, date = 'MERGED', merged
                 else:
                     status, date = ('PR OPEN' if item['state'] == 'open' else 'PR CLOSED'), item['created_at']
             else:
-                counts['issues'] += 1
                 totals['issues'] += 1
-                status, date = 'ISSUE CREATED', item['created_at']
+                continue
             events.append({'repo': f'{owner}/{repo}', 'number': item['number'], 'title': item['title'], 'url': item['html_url'], 'status': status, 'date': date})
-    return {'merged': totals['merged'], 'issues': totals['issues'], 'prs': totals['prs'], 'owners': owners, 'events': sorted(events, key=lambda e: e['date'], reverse=True)[:5]}
+    return {'merged': totals['merged'], 'issues': totals['issues'], 'prs': totals['prs'], 'events': sorted(events, key=lambda e: e['date'], reverse=True)[:3]}
 
 def leetcode():
     query = '''query Profile($username: String!) {
@@ -139,34 +135,51 @@ def block(readme, name, text):
         raise ValueError(f'Missing or duplicate README marker: {name}')
     return result
 
-def stamp(data):
-    return data.get('updated', 'pending first sync') + (' · last good data (refresh failed)' if data.get('stale') else '')
+def recent_contributions(gh):
+    labels = {'MERGED': 'Merged', 'PR OPEN': 'Open', 'PR CLOSED': 'Closed'}
+    pulls = [event for event in gh.get('events', []) if event['status'] in labels]
+    if not pulls:
+        return ''
+    lines = []
+    for event in pulls[:3]:
+        date = datetime.fromisoformat(event['date'][:10]).strftime('%b %d, %Y')
+        title = re.sub(r'^[a-z]+(?:\([^)]+\))?!?: ', '', event['title'])
+        title = title[:1].upper() + title[1:]
+        repo = event['repo'].split('/')[-1]
+        lines.append(f"**[{md(title)}]({event['url']})**<br>\n"
+                     f"<sub>{md(repo)} #{event['number']} · {labels[event['status']]} · {date}</sub>")
+    if gh.get('stale'):
+        lines.append('<sub>Showing the last saved GitHub activity.</sub>')
+    return '\n' + '\n\n'.join(lines) + '\n'
+
+
+def profile_stats(stats):
+    sections = []
+    rows = []
+    stale = []
+    for key, label in [('leetcode', 'LeetCode'), ('codeforces', 'Codeforces'), ('atcoder', 'AtCoder')]:
+        data = stats.get(key, {})
+        if 'rating' not in data:
+            continue
+        if data.get('stale'):
+            stale.append(label)
+        values = [data.get(field) for field in ('solved', 'rating', 'contests')]
+        cells = ' | '.join(str(v) if v is not None else '—' for v in values)
+        rows.append(f"| {label} | {cells} |")
+    if rows:
+        sections.append('| Platform | Solved | Rating | Contests |\n| :-- | --: | --: | --: |\n' + '\n'.join(rows))
+    if not sections:
+        return ''
+    if stale:
+        sections.append('Last saved results shown for ' + ', '.join(stale) + '.')
+    return '\n\n'.join(['<details>\n<summary>Contest stats</summary>', *sections, '</details>'])
+
 
 def update_readme(stats):
     path = ROOT/'README.md'
-    readme = path.read_text()
-    gh = stats.get('github', {})
-    if 'events' in gh:
-        lines = []
-        for e in gh['events']:
-            lines.append(f"**`{e['status']}`** · `{e['date'][:10]}` · [{md(e['repo'])} #{e['number']}]({e['url']})\n\n{md(e['title'])}\n")
-        body = '\n---\n\n'.join(lines) if lines else '_No public upstream PRs or issues found._'
-        body += f"\n\n<sub>Last successful GitHub sync: {stamp(gh)}. PRs dated by creation or merge; issues by creation.</sub>"
-    else:
-        body = '_Public activity unavailable; waiting for the first successful GitHub sync._'
-    readme = block(readme, 'ACTIVITY', body)
-    rows = ['| Ecosystem | Area of interest | Activity |','| :-- | :-- | :-- |']
-    for org in CONFIG['organizations']:
-        c = gh.get('owners', {}).get(org['owner'].lower())
-        status = f"{c['merged']} merged · {c['issues']} issues · {c['prs']} PRs" if c else ('Exploring / no public PR or issue found' if 'owners' in gh else 'Awaiting sync')
-        rows.append(f"| [{org['name']}]({org['url']}) | {org['domain']} | {status} |")
-    readme = block(readme, 'NETWORK', '\n'.join(rows))
-    lines = []
-    for k, label in [('leetcode','LeetCode'),('codeforces','Codeforces'),('atcoder','AtCoder')]:
-        v = stats.get(k,{})
-        lines.append(f'{label}: {stamp(v)}')
-    readme = block(readme, 'BENCHMARKS', '<sub>' + ' • '.join(lines) + '</sub>')
-    path.write_text(readme)
+    readme = block(path.read_text(), 'ACTIVITY', recent_contributions(stats.get('github', {})))
+    path.write_text(block(readme, 'STATS', profile_stats(stats)))
+
 
 def main():
     parser = argparse.ArgumentParser()

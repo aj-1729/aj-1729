@@ -63,24 +63,6 @@ def hero(theme):
     s.add(f'<rect x="309" y="299" width="8" height="16" fill="{s.gold}"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.3s" repeatCount="indefinite"/></rect>')
     s.save(theme,'hero')
 
-def network(theme,d):
-    s=SVG(theme,335,'Upstream network','Public merged PRs, created issues, and submitted PRs; selected open-source ecosystems.')
-    s.heading('UPSTREAM NETWORK','PUBLIC DATA')
-    for i,(k,label) in enumerate([('merged','MERGED PRs'),('issues','ISSUES CREATED'),('prs','TOTAL PRs')]):
-        x=34+i*209
-        s.rect(x,75,194,83)
-        s.text(x+13,99,label,13,s.gold)
-        s.text(x+13,139,value(d.get(k)),32,bold=True)
-    s.add(f'<path d="M340 210V229H133V249 M340 229V249 M340 229H547V249" fill="none" stroke="{s.gold}" opacity=".6"/>')
-    s.rect(240,177,200,36)
-    s.text(340,201,'aj-1729',18,bold=True,anchor='middle')
-    for i,(owner,label) in enumerate([('langfuse','Langfuse'),('openscad','OpenSCAD'),('omegaup','omegaUp')]):
-        x=34+i*209; s.rect(x,249,194,48)
-        s.text(x+97,279,label,20,bold=True,anchor='middle')
-        s.dot(x+97,249,3)
-    s.text(34,318,status(d),12,s.gold)
-    s.save(theme,'network')
-
 def graph(s,history,x,y,w,h):
     s.line(x,y+h,x+w,y+h,.2)
     if not history:
@@ -150,6 +132,6 @@ def snake_placeholder(theme):
 
 def render_all(stats):
     for theme in PALETTES:
-        hero(theme); network(theme,stats.get('github',{}))
+        hero(theme)
         for k in ('leetcode','codeforces'): benchmark(theme,k,stats.get(k,{}))
         atcoder(theme,stats.get('atcoder',{})); interests(theme); community(theme); snake_placeholder(theme)
