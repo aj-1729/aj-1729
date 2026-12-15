@@ -13,7 +13,7 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 **[Preserve pagination when navigating back](https://github.com/langfuse/langfuse/pull/22028)**<br>
 <sub>langfuse #22028 · Open · Dec 14, 2026</sub>
 
-**[Replace stylesheet-based Color List field sizing with native Qt font metrics](https://github.com/openscad/openscad/pull/7415)**<br>
+**[Remove stylesheet-based RGB field sizing in Color List](https://github.com/openscad/openscad/pull/7415)**<br>
 <sub>openscad #7415 · Open · Dec 13, 2026</sub>
 
 **[Show a retry option when the dataset check fails](https://github.com/langfuse/langfuse/pull/22021)**<br>
