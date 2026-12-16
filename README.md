@@ -10,14 +10,14 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 <!-- ACTIVITY:START -->
 
+**[Fix escaped quote normalization in MySQL EXPLAIN logs](https://github.com/omegaup/omegaup/pull/10681)**<br>
+<sub>omegaup #10681 · Merged · Dec 16, 2026</sub>
+
 **[Preserve pagination when navigating back](https://github.com/langfuse/langfuse/pull/22028)**<br>
 <sub>langfuse #22028 · Open · Dec 14, 2026</sub>
 
 **[Remove stylesheet-based RGB field sizing in Color List](https://github.com/openscad/openscad/pull/7415)**<br>
 <sub>openscad #7415 · Open · Dec 13, 2026</sub>
-
-**[Show a retry option when the dataset check fails](https://github.com/langfuse/langfuse/pull/22021)**<br>
-<sub>langfuse #22021 · Open · Dec 13, 2026</sub>
 
 <!-- ACTIVITY:END -->
 
