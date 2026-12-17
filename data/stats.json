@@ -2,8 +2,16 @@
   "github": {
     "merged": 8,
     "issues": 6,
-    "prs": 15,
+    "prs": 16,
     "events": [
+      {
+        "repo": "elixir-cloud-aai/cloud-components",
+        "number": 643,
+        "title": "feat(tes, wes): prefill run-create forms",
+        "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/643",
+        "status": "PR OPEN",
+        "date": "2026-12-17T12:50:15Z"
+      },
       {
         "repo": "openscad/openscad",
         "number": 7421,
@@ -19,17 +27,9 @@
         "url": "https://github.com/omegaup/omegaup/pull/10681",
         "status": "MERGED",
         "date": "2026-12-16T08:49:22Z"
-      },
-      {
-        "repo": "langfuse/langfuse",
-        "number": 22028,
-        "title": "fix(datasets): preserve pagination when navigating back",
-        "url": "https://github.com/langfuse/langfuse/pull/22028",
-        "status": "PR OPEN",
-        "date": "2026-12-14T06:01:30Z"
       }
     ],
-    "updated": "2026-12-17 06:06 UTC",
+    "updated": "2026-12-17 13:27 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-17 06:06 UTC",
+    "updated": "2026-12-17 13:27 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 32,
       "Unrated": 2
     },
-    "updated": "2026-12-17 06:06 UTC",
+    "updated": "2026-12-17 13:27 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-17 06:06 UTC",
+    "updated": "2026-12-17 13:27 UTC",
     "stale": false
   }
 }
