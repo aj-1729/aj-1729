@@ -1,9 +1,17 @@
 {
   "github": {
-    "merged": 8,
+    "merged": 9,
     "issues": 6,
     "prs": 16,
     "events": [
+      {
+        "repo": "openscad/openscad",
+        "number": 7415,
+        "title": "Remove stylesheet-based RGB field sizing in Color List",
+        "url": "https://github.com/openscad/openscad/pull/7415",
+        "status": "MERGED",
+        "date": "2026-12-17T22:20:33Z"
+      },
       {
         "repo": "elixir-cloud-aai/cloud-components",
         "number": 643,
@@ -19,17 +27,9 @@
         "url": "https://github.com/openscad/openscad/pull/7421",
         "status": "PR OPEN",
         "date": "2026-12-16T22:06:05Z"
-      },
-      {
-        "repo": "omegaup/omegaup",
-        "number": 10681,
-        "title": "Fix escaped quote normalization in MySQL EXPLAIN logs",
-        "url": "https://github.com/omegaup/omegaup/pull/10681",
-        "status": "MERGED",
-        "date": "2026-12-16T08:49:22Z"
       }
     ],
-    "updated": "2026-12-17 22:15 UTC",
+    "updated": "2026-12-18 05:37 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-17 22:15 UTC",
+    "updated": "2026-12-18 05:37 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 32,
       "Unrated": 2
     },
-    "updated": "2026-12-17 22:15 UTC",
+    "updated": "2026-12-18 05:37 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-17 22:15 UTC",
+    "updated": "2026-12-18 05:37 UTC",
     "stale": false
   }
 }

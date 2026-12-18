@@ -10,14 +10,14 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 <!-- ACTIVITY:START -->
 
+**[Remove stylesheet-based RGB field sizing in Color List](https://github.com/openscad/openscad/pull/7415)**<br>
+<sub>openscad #7415 · Merged · Dec 17, 2026</sub>
+
 **[Prefill run-create forms](https://github.com/elixir-cloud-aai/cloud-components/pull/643)**<br>
 <sub>cloud-components #643 · Open · Dec 17, 2026</sub>
 
 **[Add configurable black point to improve viewport shading of dark objects](https://github.com/openscad/openscad/pull/7421)**<br>
 <sub>openscad #7421 · Open · Dec 16, 2026</sub>
-
-**[Fix escaped quote normalization in MySQL EXPLAIN logs](https://github.com/omegaup/omegaup/pull/10681)**<br>
-<sub>omegaup #10681 · Merged · Dec 16, 2026</sub>
 
 <!-- ACTIVITY:END -->
 
