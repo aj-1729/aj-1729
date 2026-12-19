@@ -10,14 +10,14 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 <!-- ACTIVITY:START -->
 
+**[Fix viewport mouse handling during multi-button drags and cross-pane releases](https://github.com/openscad/openscad/pull/7436)**<br>
+<sub>openscad #7436 · Open · Dec 19, 2026</sub>
+
 **[Remove stylesheet-based RGB field sizing in Color List](https://github.com/openscad/openscad/pull/7415)**<br>
 <sub>openscad #7415 · Merged · Dec 17, 2026</sub>
 
 **[Prefill run-create forms](https://github.com/elixir-cloud-aai/cloud-components/pull/643)**<br>
 <sub>cloud-components #643 · Open · Dec 17, 2026</sub>
-
-**[Add configurable black point to improve viewport shading of dark objects](https://github.com/openscad/openscad/pull/7421)**<br>
-<sub>openscad #7421 · Open · Dec 16, 2026</sub>
 
 <!-- ACTIVITY:END -->
 

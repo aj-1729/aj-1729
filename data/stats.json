@@ -2,8 +2,16 @@
   "github": {
     "merged": 9,
     "issues": 6,
-    "prs": 16,
+    "prs": 17,
     "events": [
+      {
+        "repo": "openscad/openscad",
+        "number": 7436,
+        "title": "Fix viewport mouse handling during multi-button drags and cross-pane releases",
+        "url": "https://github.com/openscad/openscad/pull/7436",
+        "status": "PR OPEN",
+        "date": "2026-12-19T15:09:01Z"
+      },
       {
         "repo": "openscad/openscad",
         "number": 7415,
@@ -15,21 +23,13 @@
       {
         "repo": "elixir-cloud-aai/cloud-components",
         "number": 643,
-        "title": "feat(tes, wes): prefill run-create forms",
+        "title": "feat(tes,wes): prefill run-create forms",
         "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/643",
         "status": "PR OPEN",
         "date": "2026-12-17T12:50:15Z"
-      },
-      {
-        "repo": "openscad/openscad",
-        "number": 7421,
-        "title": "Add configurable black point to improve viewport shading of dark objects",
-        "url": "https://github.com/openscad/openscad/pull/7421",
-        "status": "PR OPEN",
-        "date": "2026-12-16T22:06:05Z"
       }
     ],
-    "updated": "2026-12-19 12:31 UTC",
+    "updated": "2026-12-19 21:29 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-19 12:31 UTC",
+    "updated": "2026-12-19 21:29 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 32,
       "Unrated": 2
     },
-    "updated": "2026-12-19 12:31 UTC",
+    "updated": "2026-12-19 21:29 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-19 12:31 UTC",
+    "updated": "2026-12-19 21:29 UTC",
     "stale": false
   }
 }
