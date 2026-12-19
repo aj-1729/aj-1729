@@ -27,5 +27,5 @@
 <polyline points="34.00,318.00 64.60,311.06 95.20,306.15 125.80,303.19 156.40,303.44 187.00,302.23 217.60,301.60 248.20,303.08 278.80,301.82 309.40,301.35 340.00,300.15 370.60,298.69 401.20,295.98 431.80,295.13 462.40,295.40 493.00,294.69 523.60,295.43 554.20,294.11 584.80,294.42 615.40,291.48 646.00,290.00" stroke="#8B5E25" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="646.0" cy="290.0" r="4" fill="#8B5E25"/>
 <text x="646" y="279" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="end" opacity="1">RANGE 389–1410</text>
-<text x="34" y="347" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="start" opacity="1">SYNC / 2026-12-19 05:27 UTC</text>
+<text x="34" y="347" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="start" opacity="1">SYNC / 2026-12-19 12:31 UTC</text>
 </g></svg>
