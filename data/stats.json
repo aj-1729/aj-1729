@@ -1,9 +1,17 @@
 {
   "github": {
-    "merged": 9,
+    "merged": 10,
     "issues": 6,
     "prs": 17,
     "events": [
+      {
+        "repo": "omegaup/omegaup",
+        "number": 10667,
+        "title": "fix start and end links on My contests",
+        "url": "https://github.com/omegaup/omegaup/pull/10667",
+        "status": "MERGED",
+        "date": "2026-12-20T18:05:43Z"
+      },
       {
         "repo": "openscad/openscad",
         "number": 7436,
@@ -19,17 +27,9 @@
         "url": "https://github.com/openscad/openscad/pull/7415",
         "status": "MERGED",
         "date": "2026-12-17T22:20:33Z"
-      },
-      {
-        "repo": "elixir-cloud-aai/cloud-components",
-        "number": 643,
-        "title": "feat(tes,wes): prefill run-create forms",
-        "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/643",
-        "status": "PR OPEN",
-        "date": "2026-12-17T12:50:15Z"
       }
     ],
-    "updated": "2026-12-20 12:37 UTC",
+    "updated": "2026-12-20 21:46 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-20 12:37 UTC",
+    "updated": "2026-12-20 21:46 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 32,
       "Unrated": 2
     },
-    "updated": "2026-12-20 12:37 UTC",
+    "updated": "2026-12-20 21:46 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-20 12:37 UTC",
+    "updated": "2026-12-20 21:46 UTC",
     "stale": false
   }
 }
