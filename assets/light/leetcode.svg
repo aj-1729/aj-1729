@@ -28,5 +28,5 @@
 <polyline points="34.00,295.12 60.61,296.00 87.22,293.73 113.83,289.19 140.43,286.29 167.04,285.28 193.65,283.83 220.26,283.89 246.87,280.36 273.48,278.78 300.09,279.67 326.70,276.14 353.30,276.70 379.91,275.38 406.52,276.95 433.13,273.42 459.74,271.34 486.35,271.41 512.96,270.02 539.57,269.32 566.17,270.21 592.78,270.46 619.39,270.71 646.00,268.00" stroke="#8B5E25" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="646.0" cy="268.0" r="4" fill="#8B5E25"/>
 <text x="646" y="257" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="end" opacity="1">RANGE 1514–1958</text>
-<text x="34" y="325" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="start" opacity="1">SYNC / 2026-12-21 05:54 UTC</text>
+<text x="34" y="325" fill="#8B5E25" font-size="12" font-weight="400" text-anchor="start" opacity="1">SYNC / 2026-12-21 15:47 UTC</text>
 </g></svg>
