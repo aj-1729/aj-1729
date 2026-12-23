@@ -29,14 +29,14 @@
         "date": "2026-12-17T22:20:33Z"
       }
     ],
-    "updated": "2026-12-23 14:01 UTC",
+    "updated": "2026-12-23 23:14 UTC",
     "stale": false
   },
   "leetcode": {
-    "solved": 721,
+    "solved": 722,
     "easy": 94,
     "medium": 482,
-    "hard": 145,
+    "hard": 146,
     "rating": 1958,
     "contests": 24,
     "history": [
@@ -65,11 +65,11 @@
       1915,
       1958
     ],
-    "updated": "2026-12-23 14:01 UTC",
+    "updated": "2026-12-23 23:14 UTC",
     "stale": false
   },
   "codeforces": {
-    "solved": 546,
+    "solved": 547,
     "rating": 1410,
     "max_rating": 1410,
     "contests": 21,
@@ -100,16 +100,16 @@
     "difficulty": {
       "800–1199": 323,
       "1200–1599": 188,
-      "1600+": 33,
+      "1600+": 34,
       "Unrated": 2
     },
-    "updated": "2026-12-23 14:01 UTC",
+    "updated": "2026-12-23 23:14 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-23 14:01 UTC",
+    "updated": "2026-12-23 23:14 UTC",
     "stale": false
   }
 }
