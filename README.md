@@ -33,7 +33,7 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 | Platform | Solved | Rating | Contests |
 | :-- | --: | --: | --: |
-| LeetCode | 722 | 1958 | 24 |
+| LeetCode | 723 | 1958 | 24 |
 | Codeforces | 547 | 1410 | 21 |
 | AtCoder | — | 833 | 10 |
 
