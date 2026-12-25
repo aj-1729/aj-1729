@@ -1,9 +1,25 @@
 {
   "github": {
-    "merged": 10,
+    "merged": 12,
     "issues": 6,
-    "prs": 17,
+    "prs": 19,
     "events": [
+      {
+        "repo": "ietbitmesra/IET-Website-2026",
+        "number": 28,
+        "title": "fix(frontend): restore mobile team scrolling ",
+        "url": "https://github.com/ietbitmesra/IET-Website-2026/pull/28",
+        "status": "MERGED",
+        "date": "2026-12-24T20:27:10Z"
+      },
+      {
+        "repo": "ietbitmesra/IET-Website-2026",
+        "number": 26,
+        "title": "Events page",
+        "url": "https://github.com/ietbitmesra/IET-Website-2026/pull/26",
+        "status": "MERGED",
+        "date": "2026-12-24T19:32:33Z"
+      },
       {
         "repo": "omegaup/omegaup",
         "number": 10667,
@@ -11,25 +27,9 @@
         "url": "https://github.com/omegaup/omegaup/pull/10667",
         "status": "MERGED",
         "date": "2026-12-20T18:05:43Z"
-      },
-      {
-        "repo": "openscad/openscad",
-        "number": 7436,
-        "title": "Fix viewport mouse handling during multi-button drags and cross-pane releases",
-        "url": "https://github.com/openscad/openscad/pull/7436",
-        "status": "PR OPEN",
-        "date": "2026-12-19T15:09:01Z"
-      },
-      {
-        "repo": "openscad/openscad",
-        "number": 7415,
-        "title": "Remove stylesheet-based RGB field sizing in Color List",
-        "url": "https://github.com/openscad/openscad/pull/7415",
-        "status": "MERGED",
-        "date": "2026-12-17T22:20:33Z"
       }
     ],
-    "updated": "2026-12-24 18:56 UTC",
+    "updated": "2026-12-25 06:26 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-24 18:56 UTC",
+    "updated": "2026-12-25 06:26 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 34,
       "Unrated": 2
     },
-    "updated": "2026-12-24 18:56 UTC",
+    "updated": "2026-12-25 06:26 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-24 18:56 UTC",
+    "updated": "2026-12-25 06:26 UTC",
     "stale": false
   }
 }
