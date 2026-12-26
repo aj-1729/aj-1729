@@ -29,13 +29,13 @@
         "date": "2026-12-20T18:05:43Z"
       }
     ],
-    "updated": "2026-12-26 13:26 UTC",
+    "updated": "2026-12-26 22:02 UTC",
     "stale": false
   },
   "leetcode": {
-    "solved": 723,
+    "solved": 726,
     "easy": 94,
-    "medium": 482,
+    "medium": 485,
     "hard": 147,
     "rating": 1958,
     "contests": 24,
@@ -65,11 +65,11 @@
       1915,
       1958
     ],
-    "updated": "2026-12-26 13:26 UTC",
+    "updated": "2026-12-26 22:02 UTC",
     "stale": false
   },
   "codeforces": {
-    "solved": 547,
+    "solved": 551,
     "rating": 1410,
     "max_rating": 1410,
     "contests": 21,
@@ -99,17 +99,17 @@
     ],
     "difficulty": {
       "800–1199": 323,
-      "1200–1599": 188,
-      "1600+": 34,
+      "1200–1599": 189,
+      "1600+": 37,
       "Unrated": 2
     },
-    "updated": "2026-12-26 13:26 UTC",
+    "updated": "2026-12-26 22:03 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-26 13:26 UTC",
+    "updated": "2026-12-26 22:03 UTC",
     "stale": false
   }
 }
