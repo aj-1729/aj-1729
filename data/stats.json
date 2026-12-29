@@ -2,8 +2,16 @@
   "github": {
     "merged": 12,
     "issues": 8,
-    "prs": 21,
+    "prs": 22,
     "events": [
+      {
+        "repo": "openscad/openscad",
+        "number": 7508,
+        "title": "Add experimental soft specular lighting to the 3D viewport",
+        "url": "https://github.com/openscad/openscad/pull/7508",
+        "status": "PR OPEN",
+        "date": "2026-12-29T19:58:44Z"
+      },
       {
         "repo": "omegaup/omegaup",
         "number": 10857,
@@ -19,17 +27,9 @@
         "url": "https://github.com/omegaup/omegaup/pull/10855",
         "status": "PR OPEN",
         "date": "2026-12-27T02:27:44Z"
-      },
-      {
-        "repo": "ietbitmesra/IET-Website-2026",
-        "number": 28,
-        "title": "fix(frontend): restore mobile team scrolling ",
-        "url": "https://github.com/ietbitmesra/IET-Website-2026/pull/28",
-        "status": "MERGED",
-        "date": "2026-12-24T20:27:10Z"
       }
     ],
-    "updated": "2026-12-29 07:24 UTC",
+    "updated": "2026-12-29 20:09 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-29 07:24 UTC",
+    "updated": "2026-12-29 20:09 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 37,
       "Unrated": 2
     },
-    "updated": "2026-12-29 07:24 UTC",
+    "updated": "2026-12-29 20:09 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-29 07:24 UTC",
+    "updated": "2026-12-29 20:09 UTC",
     "stale": false
   }
 }

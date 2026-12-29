@@ -10,14 +10,14 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 <!-- ACTIVITY:START -->
 
+**[Add experimental soft specular lighting to the 3D viewport](https://github.com/openscad/openscad/pull/7508)**<br>
+<sub>openscad #7508 · Open · Dec 29, 2026</sub>
+
 **[Fix duplicate question when selecting "None of the above" in Profile Preferences](https://github.com/omegaup/omegaup/pull/10857)**<br>
 <sub>omegaup #10857 · Open · Dec 27, 2026</sub>
 
 **[Fix browser back and forward navigation on the Compare Users page](https://github.com/omegaup/omegaup/pull/10855)**<br>
 <sub>omegaup #10855 · Open · Dec 27, 2026</sub>
-
-**[Restore mobile team scrolling](https://github.com/ietbitmesra/IET-Website-2026/pull/28)**<br>
-<sub>IET-Website-2026 #28 · Merged · Dec 24, 2026</sub>
 
 <!-- ACTIVITY:END -->
 
