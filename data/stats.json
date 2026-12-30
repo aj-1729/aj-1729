@@ -1,35 +1,35 @@
 {
   "github": {
-    "merged": 12,
+    "merged": 15,
     "issues": 8,
-    "prs": 22,
+    "prs": 25,
     "events": [
       {
         "repo": "openscad/openscad",
-        "number": 7508,
-        "title": "Add experimental soft specular lighting to the 3D viewport",
-        "url": "https://github.com/openscad/openscad/pull/7508",
-        "status": "PR OPEN",
-        "date": "2026-12-29T19:58:44Z"
+        "number": 7511,
+        "title": "Improve precision of out-of-range color() warnings",
+        "url": "https://github.com/openscad/openscad/pull/7511",
+        "status": "MERGED",
+        "date": "2026-12-30T19:27:19Z"
       },
       {
-        "repo": "omegaup/omegaup",
-        "number": 10857,
-        "title": "Fix duplicate question when selecting \"None of the above\" in Profile Preferences",
-        "url": "https://github.com/omegaup/omegaup/pull/10857",
-        "status": "PR OPEN",
-        "date": "2026-12-27T03:16:03Z"
+        "repo": "openscad/openscad",
+        "number": 7436,
+        "title": "Fix viewport mouse handling during multi-button drags and cross-pane releases",
+        "url": "https://github.com/openscad/openscad/pull/7436",
+        "status": "MERGED",
+        "date": "2026-12-30T19:25:33Z"
       },
       {
-        "repo": "omegaup/omegaup",
-        "number": 10855,
-        "title": "Fix browser back and forward navigation on the Compare Users page",
-        "url": "https://github.com/omegaup/omegaup/pull/10855",
-        "status": "PR OPEN",
-        "date": "2026-12-27T02:27:44Z"
+        "repo": "elixir-cloud-aai/cloud-components",
+        "number": 643,
+        "title": "feat(tes,wes): prefill run-create forms",
+        "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/643",
+        "status": "MERGED",
+        "date": "2026-12-30T15:44:55Z"
       }
     ],
-    "updated": "2026-12-30 06:49 UTC",
+    "updated": "2026-12-30 19:43 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-30 06:49 UTC",
+    "updated": "2026-12-30 19:43 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 37,
       "Unrated": 2
     },
-    "updated": "2026-12-30 06:49 UTC",
+    "updated": "2026-12-30 19:43 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-30 06:49 UTC",
+    "updated": "2026-12-30 19:43 UTC",
     "stale": false
   }
 }

@@ -10,14 +10,14 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 <!-- ACTIVITY:START -->
 
-**[Add experimental soft specular lighting to the 3D viewport](https://github.com/openscad/openscad/pull/7508)**<br>
-<sub>openscad #7508 · Open · Dec 29, 2026</sub>
+**[Improve precision of out-of-range color() warnings](https://github.com/openscad/openscad/pull/7511)**<br>
+<sub>openscad #7511 · Merged · Dec 30, 2026</sub>
 
-**[Fix duplicate question when selecting "None of the above" in Profile Preferences](https://github.com/omegaup/omegaup/pull/10857)**<br>
-<sub>omegaup #10857 · Open · Dec 27, 2026</sub>
+**[Fix viewport mouse handling during multi-button drags and cross-pane releases](https://github.com/openscad/openscad/pull/7436)**<br>
+<sub>openscad #7436 · Merged · Dec 30, 2026</sub>
 
-**[Fix browser back and forward navigation on the Compare Users page](https://github.com/omegaup/omegaup/pull/10855)**<br>
-<sub>omegaup #10855 · Open · Dec 27, 2026</sub>
+**[Prefill run-create forms](https://github.com/elixir-cloud-aai/cloud-components/pull/643)**<br>
+<sub>cloud-components #643 · Merged · Dec 30, 2026</sub>
 
 <!-- ACTIVITY:END -->
 
