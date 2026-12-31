@@ -10,14 +10,14 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 <!-- ACTIVITY:START -->
 
+**[Restore historical base height for PNG surface imports](https://github.com/openscad/openscad/pull/7515)**<br>
+<sub>openscad #7515 · Open · Dec 31, 2026</sub>
+
 **[Add key and wheel event details to Scintilla editor debug output](https://github.com/openscad/openscad/pull/7512)**<br>
 <sub>openscad #7512 · Merged · Dec 31, 2026</sub>
 
 **[Improve precision of out-of-range color() warnings](https://github.com/openscad/openscad/pull/7511)**<br>
 <sub>openscad #7511 · Merged · Dec 30, 2026</sub>
-
-**[Fix viewport mouse handling during multi-button drags and cross-pane releases](https://github.com/openscad/openscad/pull/7436)**<br>
-<sub>openscad #7436 · Merged · Dec 30, 2026</sub>
 
 <!-- ACTIVITY:END -->
 
