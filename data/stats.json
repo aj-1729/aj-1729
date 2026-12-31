@@ -1,9 +1,17 @@
 {
   "github": {
-    "merged": 15,
+    "merged": 16,
     "issues": 8,
     "prs": 25,
     "events": [
+      {
+        "repo": "openscad/openscad",
+        "number": 7512,
+        "title": "Add key and wheel event details to Scintilla editor debug output",
+        "url": "https://github.com/openscad/openscad/pull/7512",
+        "status": "MERGED",
+        "date": "2026-12-31T01:07:28Z"
+      },
       {
         "repo": "openscad/openscad",
         "number": 7511,
@@ -19,17 +27,9 @@
         "url": "https://github.com/openscad/openscad/pull/7436",
         "status": "MERGED",
         "date": "2026-12-30T19:25:33Z"
-      },
-      {
-        "repo": "elixir-cloud-aai/cloud-components",
-        "number": 643,
-        "title": "feat(tes,wes): prefill run-create forms",
-        "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/643",
-        "status": "MERGED",
-        "date": "2026-12-30T15:44:55Z"
       }
     ],
-    "updated": "2026-12-30 19:43 UTC",
+    "updated": "2026-12-31 06:49 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-30 19:43 UTC",
+    "updated": "2026-12-31 06:49 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 37,
       "Unrated": 2
     },
-    "updated": "2026-12-30 19:43 UTC",
+    "updated": "2026-12-31 06:49 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-30 19:43 UTC",
+    "updated": "2026-12-31 06:49 UTC",
     "stale": false
   }
 }
