@@ -2,8 +2,24 @@
   "github": {
     "merged": 16,
     "issues": 8,
-    "prs": 26,
+    "prs": 28,
     "events": [
+      {
+        "repo": "elixir-cloud-aai/cloud-components",
+        "number": 657,
+        "title": "fix(drs-filer): support DRS 1.5",
+        "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/657",
+        "status": "PR OPEN",
+        "date": "2026-12-31T21:26:31Z"
+      },
+      {
+        "repo": "elixir-cloud-aai/cloud-components",
+        "number": 656,
+        "title": "fix(wes): show the run ID after submission",
+        "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/656",
+        "status": "PR OPEN",
+        "date": "2026-12-31T20:16:50Z"
+      },
       {
         "repo": "openscad/openscad",
         "number": 7515,
@@ -11,25 +27,9 @@
         "url": "https://github.com/openscad/openscad/pull/7515",
         "status": "PR OPEN",
         "date": "2026-12-31T11:19:53Z"
-      },
-      {
-        "repo": "openscad/openscad",
-        "number": 7512,
-        "title": "Add key and wheel event details to Scintilla editor debug output",
-        "url": "https://github.com/openscad/openscad/pull/7512",
-        "status": "MERGED",
-        "date": "2026-12-31T01:07:28Z"
-      },
-      {
-        "repo": "openscad/openscad",
-        "number": 7511,
-        "title": "Improve precision of out-of-range color() warnings",
-        "url": "https://github.com/openscad/openscad/pull/7511",
-        "status": "MERGED",
-        "date": "2026-12-30T19:27:19Z"
       }
     ],
-    "updated": "2026-12-31 19:58 UTC",
+    "updated": "2027-01-01 07:15 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2026-12-31 19:58 UTC",
+    "updated": "2027-01-01 07:15 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 38,
       "Unrated": 2
     },
-    "updated": "2026-12-31 19:58 UTC",
+    "updated": "2027-01-01 07:15 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2026-12-31 19:58 UTC",
+    "updated": "2027-01-01 07:15 UTC",
     "stale": false
   }
 }

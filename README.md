@@ -10,14 +10,14 @@ I build backends with Node.js and PostgreSQL, solve problems in C++, and enjoy c
 
 <!-- ACTIVITY:START -->
 
+**[Support DRS 1.5](https://github.com/elixir-cloud-aai/cloud-components/pull/657)**<br>
+<sub>cloud-components #657 · Open · Dec 31, 2026</sub>
+
+**[Show the run ID after submission](https://github.com/elixir-cloud-aai/cloud-components/pull/656)**<br>
+<sub>cloud-components #656 · Open · Dec 31, 2026</sub>
+
 **[Restore historical base height for PNG surface imports](https://github.com/openscad/openscad/pull/7515)**<br>
 <sub>openscad #7515 · Open · Dec 31, 2026</sub>
-
-**[Add key and wheel event details to Scintilla editor debug output](https://github.com/openscad/openscad/pull/7512)**<br>
-<sub>openscad #7512 · Merged · Dec 31, 2026</sub>
-
-**[Improve precision of out-of-range color() warnings](https://github.com/openscad/openscad/pull/7511)**<br>
-<sub>openscad #7511 · Merged · Dec 30, 2026</sub>
 
 <!-- ACTIVITY:END -->
 
