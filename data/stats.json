@@ -2,8 +2,16 @@
   "github": {
     "merged": 18,
     "issues": 8,
-    "prs": 28,
+    "prs": 29,
     "events": [
+      {
+        "repo": "elixir-cloud-aai/krini",
+        "number": 183,
+        "title": "feat: add routing choice to workflow runs",
+        "url": "https://github.com/elixir-cloud-aai/krini/pull/183",
+        "status": "PR OPEN",
+        "date": "2027-01-02T13:16:12Z"
+      },
       {
         "repo": "elixir-cloud-aai/cloud-components",
         "number": 656,
@@ -19,17 +27,9 @@
         "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/651",
         "status": "MERGED",
         "date": "2027-01-01T13:07:04Z"
-      },
-      {
-        "repo": "elixir-cloud-aai/cloud-components",
-        "number": 657,
-        "title": "fix(drs-filer): support DRS 1.5",
-        "url": "https://github.com/elixir-cloud-aai/cloud-components/pull/657",
-        "status": "PR OPEN",
-        "date": "2026-12-31T21:26:31Z"
       }
     ],
-    "updated": "2027-01-02 06:46 UTC",
+    "updated": "2027-01-02 18:34 UTC",
     "stale": false
   },
   "leetcode": {
@@ -65,7 +65,7 @@
       1915,
       1958
     ],
-    "updated": "2027-01-02 06:46 UTC",
+    "updated": "2027-01-02 18:34 UTC",
     "stale": false
   },
   "codeforces": {
@@ -103,13 +103,13 @@
       "1600+": 38,
       "Unrated": 2
     },
-    "updated": "2027-01-02 06:46 UTC",
+    "updated": "2027-01-02 18:34 UTC",
     "stale": false
   },
   "atcoder": {
     "rating": 833,
     "contests": 10,
-    "updated": "2027-01-02 06:46 UTC",
+    "updated": "2027-01-02 18:34 UTC",
     "stale": false
   }
 }
